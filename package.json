@@ -1,0 +1,23 @@
+{
+  "name": "llm-connector-lab",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\" \"test/**/*.test.ts\" \"evals/**/*.test.ts\"",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "devDependencies": {
+    "@tensorpass/aiconnect": "^0.1.27",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}

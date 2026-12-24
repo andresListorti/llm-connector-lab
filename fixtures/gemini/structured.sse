@@ -1,0 +1,5 @@
+: synthetic, written from https://ai.google.dev/api/generate-content, 2026-12-24
+data: {"candidates":[{"content":{"parts":[{"text":"{\"status\":\"shipped\","}]}}]}
+
+data: {"candidates":[{"content":{"parts":[{"text":"\"items\":2}"}]},"finishReason":"STOP"}]}
+
